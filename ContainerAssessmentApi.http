@@ -1,0 +1,6 @@
+@ContainerAssessmentApi_HostAddress = http://localhost:5225
+
+GET {{ContainerAssessmentApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
